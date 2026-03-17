@@ -1,8 +1,9 @@
 services:
-  backend:
+  app:
     build: .
     ports:
-      - "8000:8000"
+      - "8000:8000"   # FastAPI 后端
+      - "8501:8501"   # Streamlit 前端
     env_file:
       - .env
     volumes:
